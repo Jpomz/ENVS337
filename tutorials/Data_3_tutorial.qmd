@@ -100,7 +100,7 @@ This data module is made up of three parts
         -   Prediction: Impacts will be strongest up stream, and decrease as more tributaries come in and dilute the contamination
 
 | Site Name                | Before spill | \~24h post spill | \~1 week post spill | 6-8 weeks post spill | Impact category |
-|------------|------------|------------|------------|------------|------------|
+|--------------------------|--------------|------------------|---------------------|----------------------|-----------------|
 | A55 - Howardsville       |              |                  |                     | 2015-09-23           | Reference       |
 | A60 - Below Arrastra     |              |                  |                     | 2015-09-23           | Reference       |
 | A68 - Above Cement       |              | 2015-08-08       | 2015-08-12          | 2015-09-23           | Reference       |
@@ -452,16 +452,14 @@ hypo2_bio2 <- hypo2 |>
 
 -   See Data Module 1 for examples of metrics
 
-```{=html}
 <!-- -->
-```
+
 -   the `calc_metrics()` function from data module 2 is not set up to work on the Animas River Data
 
 -   You will need to calculate the metrics of your choice "manually"
 
-```{=html}
 <!-- -->
-```
+
 -   Here, I will calculate one example to show you how to make a plot of the result.
 
 -   Your write up can include this if you want, but you will need to calculate three other metrics of your choice.
@@ -543,9 +541,7 @@ hypo2_bio2_mmi |>
     -   For both plots, put `Sample_date` on the x axis.
     -   Put the appropriate thresholds for biotype 1/2 on the correct plot
 2.  Fully interpret these results.
-    -    Remember that biotype 1 sites had samples before (reference) and after (impacted) the spill.
-        -   Are there any patterns that you notice?
-        -   What can you say about the prediction that negative effects will be seen, but they will improve through time?
+    -   Remember that biotype 1 sites had samples before (reference) and after (impacted) the spill. - Are there any patterns that you notice? - What can you say about the prediction that negative effects will be seen, but they will improve through time?
     -   Biotype 2 sites for this subset only had samples after the spill, but they were collected above (reference) and below (impacted) the confluence.
         -   Are there any patterns that you notice?
         -   What can you say about the prediction that negative effects will be seen, but they will improve through time?
@@ -570,6 +566,6 @@ hypo2_bio2_mmi |>
 2.  Do these results surprise you, or were they what you expected?
 3.  Recall that the MMI is designed to broadly assess quality for "aquatic life", but is not overly sensitive to any specific stressors. How does this change how you would interpret or discuss these results? What information would you want to include when discussing these results with someone unfamiliar with Colorado's MMI?
 
-### Final thoughts 
+### Final thoughts
 
 Feel free to share any other thoughts you have about this data, these results, the MMI, etc.
