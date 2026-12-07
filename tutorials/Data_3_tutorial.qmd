@@ -378,11 +378,34 @@ Calculate simple metrics and MMI scores for the Las Animas River Data.
 
 ## Overview
 
-1.  Load the data from the shared Google Sheets
-2.  Cut the data into different pieces based on hypotheses
-3.  Calculate simple metrics for longitudinal data
-4.  Calculate MMI scores for Biotype 1 and 2 as appropriate
-5.  Recombine results to answer specific predictions
+1.  Start a new script
+2.  Load the data from the shared Google Sheets
+3.  Cut the data into different pieces based on hypotheses
+4.  Calculate simple metrics for longitudinal data
+5.  Calculate MMI scores for Biotype 1 and 2 as appropriate
+6.  Recombine results to answer specific predictions
+
+## Start a new script
+
+-   Make a new script for your homework assignment
+
+-   Put the following at the top
+
+```{r}
+#| eval: false
+
+source("Data_3_custom_functions.R")
+library(tidyverse)
+
+# make sure to download these first and put them in your "data/" folder. 
+taxa <- read_csv("data/MMI_taxa_info.csv")
+animas_categories <- read_csv("data/las_animas_categories.csv") |>
+  mutate(site_category = factor(
+    site_category,
+    levels = c("reference",
+               "impacted")))
+
+```
 
 ## Download data from Google Sheets
 
@@ -390,7 +413,7 @@ Calculate simple metrics and MMI scores for the Las Animas River Data.
 
     -   **NOTE**: do **NOT** put this in your script, just run it once in your console
 
-    -   `install.packages(googlesheets4)`
+    -   `install.packages("googlesheets4")`
 
 -   Load the library and prepare the session
 
@@ -406,7 +429,7 @@ gs4_deauth()
 
 ```{r}
 # this is the link for FA2026
-# MAke sure it's updated for future classes
+# Make sure it's updated for future classes
 sheet_url <- "https://docs.google.com/spreadsheets/d/1wXRXqfBh6_ZDQVxkUaPT4DmoNSPi477qVDyDgnktajs/edit?usp=sharing/"
 
 sheet_names <- sheet_names(sheet_url)
@@ -415,6 +438,12 @@ sheet_names
 ```
 
 -   read in data stored in Google Sheet
+
+```{r}
+#| include: false
+sheet_names <- sheet_names[sheet_names %in% c("A75CC-Justin", "A72-justin")]
+
+```
 
 ```{r}
 animas_data <- map_dfr(sheet_names, function(tab) {
