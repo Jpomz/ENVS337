@@ -99,6 +99,7 @@ This data module is made up of three parts
 
         -   Prediction: Impacts will be strongest up stream, and decrease as more tributaries come in and dilute the contamination
 
+
 | Full Site Name | Before spill | \~24h post spill | \~1 week post spill | 6-8 weeks post spill | Impact category |
 |------------|------------|------------|------------|------------|------------|
 | A55 - Howardsville |  |  |  | 2015-09-23 | Reference |
@@ -177,9 +178,11 @@ This data module is made up of three parts
         -   Scroll down to find the table with your site code/name on it
         -   Make sure the **site and date** combination is correct
 
-    6.  Most of the data you will enter is exactly as it appears on the sheet, but you will need to add the following from the assignment table
+    6.  Most of the data you will enter is exactly as it appears on the sheet, but you will need to add the following:
 
-        -   Biotype (2 or 1)
+        -   Biotype (2 or 1) (from the data entry assignment table)
+        
+        -   "Total count" appears once below the table of data you need to enter. Enter this number in the `total_count` column on Google Sheets. Repeat that value for every row in the sheet. 
 
         -   Sample date in proper SI format, separated with a - :
 
@@ -187,11 +190,9 @@ This data module is made up of three parts
 
             -   `2015-10-15`
 
-        -   Sample month needs to be entered as two digits
+        -   Sample month needs to be entered as a single number
 
-            -   **Correct**: `08`, `09`, `10`
-
-            -   **Incorrect:** 8, 9
+            -   **Correct**: `8`, `9`, `10`
 
     7.  Type the `Taxon` name ***EXACTLY*** as it appears in the original data
 

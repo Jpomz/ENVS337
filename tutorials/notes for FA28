@@ -1,0 +1,35 @@
+NOtes for data modules next time (Fall 2028)
+
+Make the google sheet template for module 3 match the bonita peak data
+
+This will make it easier for students to calc simple metrics as shown in module 1 
+
+Add the total_count column to google sheets
+
+Re-make the custom functions 03 to follow the new template (e.g., no capitals in column names)
+
+simplify tutorial 3 - don't need to make BP match google sheets; make it clearer which sections are the tutorial and the assignment. Setup each section separately (libraries, data, etc.)
+
+Do I need to change the distance downstream and/or add sample dates to the las-animas-categories table? Some of the assignments looked weird i.e., Ref/NA or Ref/Impact on same column graph
+
+# General alignment
+
+## single metrics
+### Lecture: Go over single metrics and discuss what each tells us. Look at examples (pull from CO MMI lecture)
+### Data: module 1 - manual calculation
+
+## Indices: 
+### Lecture: make a new one
+GPA analogy. An A = 4, a B = 3... an F = 0
+For EPT richness, what value = an A? What GPA score?
+For example, EPT rich of 25 = score of 10, EPT rich of 15 = 5, EPT < 10 = 1
+### Data module 2: calc our own index
+Can I make it more hands on without asking them to write their own functions? Or maybe it was fine to have it be automatic in class, and the functions are there for people to explore if they want
+
+## CO MMI
+### Lecture: basically what I have. Trim it down to introduce the MMI and then have them complete the in class worksheet
+### Data 3: MAYBE add a manual calculation of one of the metrics. Show one in class, compare it with function out put. 
+One problem: have them calc one manually, compare it with function
+Problem: split data into 4 parts and use functions to calc MMI
+Problem: use data 1 as template, pick three single metrics to calc 
+
