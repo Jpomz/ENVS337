@@ -24,7 +24,14 @@ GPA analogy. An A = 4, a B = 3... an F = 0
 For EPT richness, what value = an A? What GPA score?
 For example, EPT rich of 25 = score of 10, EPT rich of 15 = 5, EPT < 10 = 1
 ### Data module 2: calc our own index
+
 Can I make it more hands on without asking them to write their own functions? Or maybe it was fine to have it be automatic in class, and the functions are there for people to explore if they want
+
+change example metrics - I picked the "best" ones. Pick at least one good and bad, maybe two in the middle?
+
+Have them plot just their metrics --> modify function to be able to do this?
+display the average score for each metric with the training categories
+
 Change assignment to ask for plots/tables something that is easier to assess if they completed it or not. 
 
 ## CO MMI
@@ -33,4 +40,6 @@ Change assignment to ask for plots/tables something that is easier to assess if 
 One problem: have them calc one manually, compare it with function
 Problem: split data into 4 parts and use functions to calc MMI
 Problem: use data 1 as template, pick three single metrics to calc 
+
+group_by sample_date
 
