@@ -67,7 +67,7 @@ bio2_mmi <- function(metrics, group_column = site_code){
     select({{group_column}}, Sample_date, mmi_score)
 }
 
-calc_bio1_metrics <- function(counts) {
+calc_bio1_metrics <- function(counts, group_column = site_code) {
   counts |>
     group_by(Sample_date, {{group_column}}) |>
     summarise(
@@ -79,12 +79,11 @@ calc_bio1_metrics <- function(counts) {
       apt_Intol = 100 * n_distinct(Taxon[Bio_1_sensitive == TRUE]) / n_distinct(Taxon),
       pi_IncrMidElev = 100 * sum(Count[Bio_1_tolerant == TRUE]) / sum(Count),
       ClngrTax = n_distinct(Taxon[Habit %in% c('clinger')]),
-      PredShrTaxFac = n_distinct(Taxon[FFG %in% c('predator', 'shredder')]),
-      .by = site_code
+      PredShrTaxFac = n_distinct(Taxon[FFG %in% c('predator', 'shredder')])
     )
 }
 
-bio1_mmi <- function(metrics){
+bio1_mmi <- function(metrics, group_column = site_code){
   metrics |>
     mutate( aEPTTax= 100 *aEPTTax  / 24,
             NonINPct= 100 *(48.3 - NonINPct)  / 48.3,
